@@ -1,0 +1,59 @@
+{
+  "full_model": {
+    "num_features": 49,
+    "auroc": 0.9812,
+    "auprc": 0.9932,
+    "brier_score": 0.037,
+    "ece": 0.0314,
+    "delta_auroc_vs_full": 0.0
+  },
+  "without_temporal": {
+    "num_features": 42,
+    "auroc": 0.9452,
+    "auprc": 0.9656,
+    "brier_score": 0.0432,
+    "ece": 0.0279,
+    "delta_auroc_vs_full": -0.036
+  },
+  "without_spatial": {
+    "num_features": 38,
+    "auroc": 0.9826,
+    "auprc": 0.9952,
+    "brier_score": 0.039,
+    "ece": 0.0425,
+    "delta_auroc_vs_full": 0.0014
+  },
+  "without_motion": {
+    "num_features": 44,
+    "auroc": 0.9841,
+    "auprc": 0.9939,
+    "brier_score": 0.0285,
+    "ece": 0.0337,
+    "delta_auroc_vs_full": 0.0029
+  },
+  "without_task_requirements": {
+    "num_features": 33,
+    "auroc": 0.9812,
+    "auprc": 0.9932,
+    "brier_score": 0.037,
+    "ece": 0.0314,
+    "delta_auroc_vs_full": 0.0
+  },
+  "without_affordance_mismatch": {
+    "num_features": 44,
+    "auroc": 0.9927,
+    "auprc": 0.9977,
+    "brier_score": 0.0282,
+    "ece": 0.039,
+    "delta_auroc_vs_full": 0.0115
+  },
+  "naive_instance_split_leaked": {
+    "num_features": 49,
+    "auroc": 0.9612,
+    "auprc": 0.9864,
+    "brier_score": 0.0604,
+    "ece": 0.052,
+    "delta_auroc_vs_full": -0.02,
+    "note": "Evaluated with naive K-Fold. Demonstrates optimistic score inflation due to cross-video instance leakage."
+  }
+}

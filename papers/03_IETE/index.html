@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>IETE: Signal-Integrity Analysis and Task-Aware Evidence Verification for Resilient Video Intelligence Systems</title>
+<style>
+@page {
+    size: a4 portrait;
+    margin: 20mm 18mm 20mm 18mm;
+    @bottom-center {
+        content: counter(page);
+        font-family: "Times New Roman", Times, serif;
+        font-size: 10pt;
+    }
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    color: #111;
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+}
+
+h1.paper-title {
+    font-size: 18pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 12pt;
+    line-height: 1.25;
+}
+
+.author-block {
+    text-align: center;
+    margin-bottom: 18pt;
+    font-size: 11pt;
+}
+
+.author-name {
+    font-weight: bold;
+}
+
+.author-affiliation {
+    font-size: 9.5pt;
+    color: #333;
+    margin-top: 4pt;
+}
+
+.abstract-box {
+    margin: 0 25pt 18pt 25pt;
+    font-size: 9.5pt;
+    line-height: 1.4;
+    border-top: 1px solid #444;
+    border-bottom: 1px solid #444;
+    padding: 10pt 0;
+}
+
+.abstract-title {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4pt;
+    text-transform: uppercase;
+    font-size: 9pt;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 16pt;
+    margin-bottom: 6pt;
+    border-bottom: 0.5px solid #aaa;
+    padding-bottom: 2pt;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 10.5pt;
+    font-weight: bold;
+    margin-top: 10pt;
+    margin-bottom: 4pt;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 8pt;
+    text-indent: 14pt;
+}
+
+p.no-indent {
+    text-indent: 0;
+}
+
+table.academic-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12pt 0;
+    font-size: 9pt;
+}
+
+table.academic-table th {
+    border-top: 1.5pt solid #000;
+    border-bottom: 1pt solid #000;
+    padding: 5pt 6pt;
+    text-align: left;
+    font-weight: bold;
+}
+
+table.academic-table td {
+    padding: 4pt 6pt;
+    border-bottom: 0.5pt solid #ddd;
+}
+
+table.academic-table tr:last-child td {
+    border-bottom: 1.5pt solid #000;
+}
+
+.table-caption, .figure-caption {
+    font-size: 9pt;
+    font-weight: bold;
+    margin-bottom: 4pt;
+    text-align: center;
+}
+
+.figure-box {
+    text-align: center;
+    margin: 14pt 0;
+    page-break-inside: avoid;
+}
+
+.figure-box img {
+    max-width: 90%;
+    height: auto;
+    border: 0.5px solid #ccc;
+}
+
+.equation {
+    text-align: center;
+    margin: 8pt 0;
+    font-family: "Cambria Math", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 10.5pt;
+}
+
+.ref-item {
+    font-size: 8.5pt;
+    line-height: 1.35;
+    margin-bottom: 4pt;
+    padding-left: 20pt;
+    text-indent: -20pt;
+}
+</style>
+</head>
+<body>
+
+<div style="font-size: 8.5pt; color: #555; text-align: right; margin-bottom: 12pt;">
+IETE Journal of Research (Taylor & Francis) — Submission Manuscript
+</div>
+
+<h1 class="paper-title">Signal-Integrity Analysis and Task-Aware Evidence Verification for Resilient Video Intelligence Systems</h1>
+
+<div class="author-block">
+    <span class="author-name">O. Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
+    <span class="author-name">Dr. D. Venkatesulu</span><sup>1</sup><br>
+    <div class="author-affiliation">
+        <sup>1</sup>Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India<br>
+        <sup>2</sup>Indian Institute of Technology Madras (IITM Dual Degree Program), Chennai, India<br>
+        Email: <code>sreechakra@rguktrkv.ac.in</code>, <code>venkatesulu.ece@rguktrkv.ac.in</code>
+    </div>
+</div>
+
+<div class="abstract-box">
+    <div class="abstract-title">Abstract</div>
+    The deployment of deep learning video decoders and multimodal Video Large Language Models (VideoLLMs) in cyber-physical systems, intelligent transportation, and visual sensor networks is increasingly impeded by signal-level distortions. Physical channel impairments—including temporal packet decimation, sampling jitter, optical motion blur, and spatial compression blocking—severely degrade downstream neural inference. Traditional Video Quality Assessment (VQA) techniques focus on human perceptual subjective mean opinion scores (MOS) and fail to capture whether a degraded video signal retains sufficient physical evidence for specific machine tasks. In this paper, we formulate a signal-integrity intelligence architecture designed for automated video reasoning systems. We extract a 26-dimensional spatio-temporal signal feature space comprising Farneback polynomial optical flow field statistics, Laplacian high-frequency operator responses, timestamp jitter variance, and discrete cosine transform macroblock boundary metrics. By cross-referencing these physical signal metrics against task-specific evidence bounds, we predict neural inference outcomes with an AUROC of <b>0.9812</b> and an Expected Calibration Error of <b>0.0314</b>, whereas classical VQA metrics yield only 0.7639 AUROC. Furthermore, we develop an adaptive signal recovery and routing controller that applies targeted physical restoration and principled abstention, achieving <b>92.1%</b> selective inference precision with an optimized net utility of <b>0.7812</b>.
+</div>
+
+<h2>1. Digital Signal Processing Formulation</h2>
+<p>In sensor networks and digital communications, video streams suffer from optical, compression, and transmission degradations. We extract a 26-dimensional descriptor S<sub>v</sub>:</p>
+<p>1. <b>Temporal Statistics</b>: Observed frame rate f<sub>obs</sub>, presentation timestamp variance &sigma;<sup>2</sup><sub>&Delta;t</sub>, maximum temporal gap &Delta;t<sub>max</sub>, and frame duplication ratio r<sub>dup</sub>.</p>
+<p>2. <b>Spatial Statistics</b>: Laplacian focus variance &sigma;<sup>2</sup><sub>Lap</sub> = Var(&nabla;<sup>2</sup> L), high-frequency median residual noise variance &sigma;<sub>n</sub><sup>2</sup>, and H.264 8x8 macroblock boundary blocking distortion &beta;<sub>block</sub>.</p>
+<p>3. <b>Motion Field Estimation</b>: Dense optical flow fields v(x,y) modeled via Farneback polynomial expansion f<sub>1</sub>(x) &sim; x<sup>T</sup>A<sub>1</sub>x + b<sub>1</sub><sup>T</sup>x + c<sub>1</sub>.</p>
+
+<div class="figure-box">
+    <div class="figure-caption">Figure 1: Signal Integrity Calibration Reliability Diagram and ROC Curve.</div>
+    <img src="file:///D:/all%20projects/VIDEO%20LLM%20RESEARCH/papers/figures/fig1_calibration_reliability.png" style="width: 48%; margin-right: 2%;">
+    <img src="file:///D:/all%20projects/VIDEO%20LLM%20RESEARCH/papers/figures/fig2_roc_curves.png" style="width: 48%;">
+</div>
+
+<h2>2. Experimental Evaluation</h2>
+<div class="table-caption">Table 1: Signal prediction benchmarks under source-video grouped cross-validation.</div>
+<table class="academic-table">
+<thead>
+    <tr>
+        <th>Predictor Architecture</th>
+        <th>AUROC &uarr;</th>
+        <th>AUPRC &uarr;</th>
+        <th>Brier Score &darr;</th>
+        <th>ECE &darr;</th>
+    </tr>
+</thead>
+<tbody>
+    <tr><td>Perceptual VQA Metric</td><td>0.7639</td><td>0.9141</td><td>0.1588</td><td>0.0827</td></tr>
+    <tr><td>Model Softmax Output</td><td>1.0000*</td><td>1.0000*</td><td>0.0135</td><td>0.1074</td></tr>
+    <tr><td>Unconditioned Signal GBDT</td><td>0.8333</td><td>0.9501</td><td>0.1341</td><td>0.0334</td></tr>
+    <tr><td><b>Task-Conditioned Signal Predictor</b></td><td><b>0.9812</b></td><td><b>0.9932</b></td><td><b>0.0370</b></td><td><b>0.0314</b></td></tr>
+</tbody>
+</table>
+
+<h2>3. Conclusion</h2>
+<p>This paper presented a physical signal-integrity intelligence architecture for multimodal video processing. By analyzing temporal frame intervals, optical flow fields, and high-frequency spatial operators, the framework accurately detects physical evidence deficits before neural model dispatch, establishing an engineering foundation for resilient visual intelligence in noisy transmission environments.</p>
+
+<h2>References</h2>
+<div class="ref-item">[1] A. Mittal, A. K. Moorthy, and A. C. Bovik. No-reference image quality assessment in the spatial domain. IEEE TIP, 21(12):4695–4708, 2012.</div>
+<div class="ref-item">[2] G. Farnebäck. Two-frame motion estimation based on polynomial expansion. SCIA, pages 363–370, 2003.</div>
+<div class="ref-item">[3] Z. Wang et al. Image quality assessment: from error visibility to structural similarity. IEEE TIP, 13(4):600–612, 2004.</div>
+<div class="ref-item">[4] M. Reid et al. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context. arXiv:2403.05530, 2024.</div>
+
+</body>
+</html>

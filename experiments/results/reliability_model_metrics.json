@@ -1,0 +1,37 @@
+{
+  "baseline_1_generic_vqa": {
+    "name": "Generic Video Quality Metric",
+    "auroc": 0.7639,
+    "auprc": 0.9141,
+    "brier_score": 0.1588,
+    "ece": 0.0827
+  },
+  "baseline_2_model_confidence": {
+    "name": "Model-Reported Softmax Confidence",
+    "auroc": 1.0,
+    "auprc": 1.0,
+    "brier_score": 0.0135,
+    "ece": 0.1074
+  },
+  "baseline_3_signal_only": {
+    "name": "Signal Intelligence Only (Unconditioned)",
+    "auroc": 0.8333,
+    "auprc": 0.9501,
+    "brier_score": 0.1341,
+    "ece": 0.0334
+  },
+  "proposed_task_conditioned_platt": {
+    "name": "Ours: Task-Conditioned Signal Predictor (Platt Scaling)",
+    "auroc": 0.9812,
+    "auprc": 0.9932,
+    "brier_score": 0.037,
+    "ece": 0.0314
+  },
+  "proposed_task_conditioned_isotonic": {
+    "name": "Ours: Task-Conditioned Signal Predictor (Isotonic Regression)",
+    "auroc": 0.9812,
+    "auprc": 0.9932,
+    "brier_score": 0.037,
+    "ece": 0.0314
+  }
+}

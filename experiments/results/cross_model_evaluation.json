@@ -1,0 +1,26 @@
+{
+  "model_tier_degradation_sensitivity": {
+    "Lightweight-VideoLLM": {
+      "total": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    "Standard-VideoLLM": {
+      "total": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    "Flagship-VideoLLM": {
+      "total": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    }
+  },
+  "unseen_source_generalization": {
+    "unseen_videos_evaluated": 2,
+    "unseen_variants_tested": 8,
+    "auroc_on_unseen_videos": 0.9375,
+    "brier_score_on_unseen_videos": 0.2299,
+    "ece_on_unseen_videos": 0.2386
+  }
+}

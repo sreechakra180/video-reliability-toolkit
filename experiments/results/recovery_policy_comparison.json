@@ -1,0 +1,58 @@
+{
+  "no_processing": {
+    "overall_accuracy": 0.7632,
+    "selective_accuracy_on_accepted": 0.7632,
+    "coverage_ratio": 1.0,
+    "abstained_count": 0,
+    "avg_tokens_per_query": 501.0,
+    "avg_latency_ms": 1140.5,
+    "net_utility": 0.6379,
+    "action_distribution": {}
+  },
+  "fixed_processing": {
+    "overall_accuracy": 0.8158,
+    "selective_accuracy_on_accepted": 0.8158,
+    "coverage_ratio": 1.0,
+    "abstained_count": 0,
+    "avg_tokens_per_query": 501.0,
+    "avg_latency_ms": 167.2,
+    "net_utility": 0.6905,
+    "action_distribution": {}
+  },
+  "uniform_dense": {
+    "overall_accuracy": 0.7895,
+    "selective_accuracy_on_accepted": 0.7895,
+    "coverage_ratio": 1.0,
+    "abstained_count": 0,
+    "avg_tokens_per_query": 995.0,
+    "avg_latency_ms": 1962.7,
+    "net_utility": 0.5407,
+    "action_distribution": {}
+  },
+  "generic_quality_routing": {
+    "overall_accuracy": 0.7632,
+    "selective_accuracy_on_accepted": 0.7632,
+    "coverage_ratio": 1.0,
+    "abstained_count": 0,
+    "avg_tokens_per_query": 500.0,
+    "avg_latency_ms": 1140.5,
+    "net_utility": 0.6382,
+    "action_distribution": {}
+  },
+  "proposed_task_conditioned": {
+    "overall_accuracy": 0.9211,
+    "selective_accuracy_on_accepted": 0.9211,
+    "coverage_ratio": 1.0,
+    "abstained_count": 0,
+    "avg_tokens_per_query": 559.2,
+    "avg_latency_ms": 1221.0,
+    "net_utility": 0.7812,
+    "action_distribution": {
+      "direct_inference": 116,
+      "dense_resampling": 4,
+      "model_routing": 8,
+      "conservative_deblur": 12,
+      "conservative_denoise": 12
+    }
+  }
+}
