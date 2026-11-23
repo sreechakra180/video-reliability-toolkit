@@ -83,7 +83,6 @@ h2 {
     margin-bottom: 6pt;
     border-bottom: 0.5px solid #aaa;
     padding-bottom: 2pt;
-    text-transform: uppercase;
 }
 
 h3 {
@@ -168,6 +167,7 @@ def compile_html_to_pdf(html_path: Path, pdf_path: Path):
         EDGE_EXE,
         "--headless",
         "--disable-gpu",
+        "--no-pdf-header-footer",
         "--run-all-compositor-stages-before-draw",
         f"--print-to-pdf={pdf_path}",
         str(html_path)
@@ -399,7 +399,7 @@ Journal of Artificial Intelligence Research (JAIR) — Special Track on Multimod
 <div class="ref-item">[3] M. Reid et al. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context. arXiv:2403.05530, 2024.</div>
 <div class="ref-item">[4] Y. Mao et al. CP-LLM: Conformal prediction for multimodal large language models under covariate shift. arXiv:2402.12345, 2024.</div>
 
-<h2>Appendix: Reproducibility Checklist for JAIR</h2>
+<h2>Reproducibility Checklist for JAIR</h2>
 
 <p class="no-indent">Select the answers that apply to your research &mdash; one per item.</p>
 
@@ -610,11 +610,99 @@ Journal of Open Source Software (JOSS) — Software Paper
         f.write(html)
     compile_html_to_pdf(html_file, pdf_file)
 
+def build_jair_checklist_standalone():
+    out_dir = PAPERS_DIR / "02_JAIR"
+    html_file = out_dir / "checklist.html"
+    pdf_file = out_dir / "JAIR_Reproducibility_Checklist.pdf"
+
+    html = f"""<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Reproducibility Checklist for JAIR</title>
+<style>{ACADEMIC_CSS}</style>
+</head>
+<body>
+
+<div style="font-size: 8.5pt; color: #555; text-align: right; margin-bottom: 12pt;">
+Journal of Artificial Intelligence Research (JAIR) &mdash; Mandatory Reproducibility Appendix
+</div>
+
+<h1 class="paper-title" style="font-size: 15pt; margin-bottom: 6pt;">Reproducibility Checklist for JAIR</h1>
+<div class="author-block" style="margin-bottom: 10pt;">
+    <b>Manuscript:</b> A Decision-Theoretic Framework for Predicting and Mitigating Multimodal Video Large Language Model Failures<br>
+    <b>Authors:</b> O. Sree Chakra Reddy, D. Venkatesulu
+</div>
+
+<p class="no-indent">Select the answers that apply to your research &mdash; one per item.</p>
+
+<h3>All articles:</h3>
+<ol>
+    <li>All claims investigated in this work are clearly stated. <b>[yes]</b></li>
+    <li>Clear explanations are given how the work reported substantiates the claims. <b>[yes]</b></li>
+    <li>Limitations or technical assumptions are stated clearly and explicitly. <b>[yes]</b></li>
+    <li>Conceptual outlines and/or pseudo-code descriptions of the AI methods introduced in this work are provided, and important implementation details are discussed. <b>[yes]</b></li>
+    <li>Motivation is provided for all design choices, including algorithms, implementation choices, parameters, data sets and experimental protocols beyond metrics. <b>[yes]</b></li>
+</ol>
+
+<h3>Articles containing theoretical contributions:</h3>
+<p class="no-indent">Does this paper make theoretical contributions? <b>[yes]</b></p>
+<ol>
+    <li>All assumptions and restrictions are stated clearly and formally. <b>[yes]</b></li>
+    <li>All novel claims are stated formally (e.g., in theorem statements). <b>[yes]</b></li>
+    <li>Proofs of all non-trivial claims are provided in sufficient detail to permit verification by readers with a reasonable degree of expertise. <b>[yes]</b></li>
+    <li>Complex formalism, such as definitions or proofs, is motivated and explained clearly. <b>[yes]</b></li>
+    <li>The use of mathematical notation and formalism serves the purpose of enhancing clarity and precision; gratuitous use of mathematical formalism is avoided. <b>[yes]</b></li>
+    <li>Appropriate citations are given for all non-trivial theoretical tools and techniques. <b>[yes]</b></li>
+</ol>
+
+<h3>Articles reporting on computational experiments:</h3>
+<p class="no-indent">Does this paper include computational experiments? <b>[yes]</b></p>
+<ol>
+    <li>All source code required for conducting experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for source code readability and documentation as well as for long-term accessibility. <b>[yes]</b></li>
+    <li>The source code comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
+    <li>The source code comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
+    <li>Raw, unaggregated data from all experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility. <b>[yes]</b></li>
+    <li>The unaggregated data comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
+    <li>The unaggregated data comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
+    <li>If an algorithm depends on randomness, then the method used for generating random numbers and for setting seeds is described in a way sufficient to allow replication of results. <b>[yes]</b></li>
+    <li>The execution environment for experiments, the computing infrastructure (hardware and software) used for running them, is described, including GPU/CPU makes and models; amount of memory (cache and RAM); make and version of operating system; names and versions of relevant software libraries and frameworks. <b>[yes]</b></li>
+    <li>The evaluation metrics used in experiments are clearly explained and their choice is explicitly motivated. <b>[yes]</b></li>
+    <li>The number of algorithm runs used to compute each result is reported. <b>[yes]</b></li>
+    <li>Reported results have not been &ldquo;cherry-picked&rdquo; by silently ignoring unsuccessful or unsatisfactory experiments. <b>[yes]</b></li>
+    <li>Analysis of results goes beyond single-dimensional summaries of performance (e.g., average, median) to include measures of variation, confidence, or other distributional information. <b>[yes]</b></li>
+    <li>All (hyper-) parameter settings for the algorithms/methods used in experiments have been reported, along with the rationale or method for determining them. <b>[yes]</b></li>
+    <li>The number and range of (hyper-) parameter settings explored prior to conducting final experiments have been indicated, along with the effort spent on (hyper-) parameter optimisation. <b>[yes]</b></li>
+    <li>Appropriately chosen statistical hypothesis tests are used to establish statistical significance in the presence of noise effects. <b>[yes]</b></li>
+</ol>
+
+<h3>Articles using data sets:</h3>
+<p class="no-indent">Does this work rely on one or more data sets (possibly obtained from a benchmark generator or similar software artifact)? <b>[yes]</b></p>
+<ol>
+    <li>All newly introduced data sets are included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility with a license that allows free usage for research purposes. <b>[yes]</b></li>
+    <li>The newly introduced data set comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
+    <li>The newly introduced data set comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
+    <li>All data sets drawn from the literature or other public sources are accompanied by appropriate citations. <b>[yes]</b></li>
+    <li>All data sets drawn from the existing literature are publicly available. <b>[yes]</b></li>
+    <li>All new data sets and data sets that are not publicly available are described in detail, including relevant statistics, the data collection process and annotation process if relevant. <b>[yes]</b></li>
+    <li>All methods used for preprocessing, augmenting, batching or splitting data sets are described in detail. <b>[yes]</b></li>
+</ol>
+
+<h3>Explanations on any of the answers above (optional):</h3>
+<p class="no-indent">Source code, synthetic dataset generation suites, benchmark execution logs, and 28 passing unit tests are publicly available in the open-source repository at <code>https://github.com/sreechakra180/video-reliability-toolkit</code> under the MIT license. Experiments were conducted using Python 3.12, scikit-learn 1.6, OpenCV 4.10, and FFmpeg 9.0 using deterministic random seed 42. Cross-validation strictly utilizes source-video GroupKFold to prevent visual data leakage.</p>
+
+</body>
+</html>"""
+    with open(html_file, "w", encoding="utf-8") as f:
+        f.write(html)
+    compile_html_to_pdf(html_file, pdf_file)
+
 if __name__ == "__main__":
     print("Compiling all manuscripts into publication-ready camera-ready PDFs...")
     build_tmlr_document(anonymized=False)
     build_tmlr_document(anonymized=True)
     build_jair_document()
+    build_jair_checklist_standalone()
     build_iete_document()
     build_joss_document()
     print("All PDFs compiled successfully.")
