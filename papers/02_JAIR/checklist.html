@@ -159,64 +159,68 @@ table.academic-table tr:last-child td {
 Journal of Artificial Intelligence Research (JAIR) &mdash; Mandatory Reproducibility Appendix
 </div>
 
-<h1 class="paper-title" style="font-size: 15pt; margin-bottom: 6pt;">Reproducibility Checklist for JAIR</h1>
+<h1 class="paper-title" style="font-size: 15pt; margin-bottom: 6pt;">Appendix C: Reproducibility Checklist for JAIR</h1>
+<h3 style="font-size: 11pt; color: #333; margin-top: 2pt;">C Reproducibility Checklist for JAIR</h3>
 <div class="author-block" style="margin-bottom: 10pt;">
     <b>Manuscript:</b> A Decision-Theoretic Framework for Predicting and Mitigating Multimodal Video Large Language Model Failures<br>
-    <b>Authors:</b> O. Sree Chakra Reddy, D. Venkatesulu
+    <b>Authors:</b> Sree Chakra Reddy, D. Venkatesulu
 </div>
 
 <p class="no-indent">Select the answers that apply to your research &mdash; one per item.</p>
 
 <h3>All articles:</h3>
-<ol>
-    <li>All claims investigated in this work are clearly stated. <b>[yes]</b></li>
-    <li>Clear explanations are given how the work reported substantiates the claims. <b>[yes]</b></li>
-    <li>Limitations or technical assumptions are stated clearly and explicitly. <b>[yes]</b></li>
-    <li>Conceptual outlines and/or pseudo-code descriptions of the AI methods introduced in this work are provided, and important implementation details are discussed. <b>[yes]</b></li>
-    <li>Motivation is provided for all design choices, including algorithms, implementation choices, parameters, data sets and experimental protocols beyond metrics. <b>[yes]</b></li>
+<ol style="list-style-type: none; padding-left: 0;">
+    <li>(1) All claims investigated in this work are clearly stated. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(2) Clear explanations are given how the work reported substantiates the claims. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(3) Limitations or technical assumptions are stated clearly and explicitly. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(4) Conceptual outlines and/or pseudo-code descriptions of the AI methods introduced in this work are provided, and important implementation details are discussed. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(5) Motivation is provided for all design choices, including algorithms, implementation choices, parameters, data sets and experimental protocols beyond metrics. [yes/partially/no] &mdash; <b>[yes]</b></li>
 </ol>
 
 <h3>Articles containing theoretical contributions:</h3>
-<p class="no-indent">Does this paper make theoretical contributions? <b>[yes]</b></p>
-<ol>
-    <li>All assumptions and restrictions are stated clearly and formally. <b>[yes]</b></li>
-    <li>All novel claims are stated formally (e.g., in theorem statements). <b>[yes]</b></li>
-    <li>Proofs of all non-trivial claims are provided in sufficient detail to permit verification by readers with a reasonable degree of expertise. <b>[yes]</b></li>
-    <li>Complex formalism, such as definitions or proofs, is motivated and explained clearly. <b>[yes]</b></li>
-    <li>The use of mathematical notation and formalism serves the purpose of enhancing clarity and precision; gratuitous use of mathematical formalism is avoided. <b>[yes]</b></li>
-    <li>Appropriate citations are given for all non-trivial theoretical tools and techniques. <b>[yes]</b></li>
+<p class="no-indent">Does this paper make theoretical contributions? [yes/no] &mdash; <b>[yes]</b></p>
+<p class="no-indent">If yes, please complete the list below.</p>
+<ol style="list-style-type: none; padding-left: 0;">
+    <li>(1) All assumptions and restrictions are stated clearly and formally. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(2) All novel claims are stated formally (e.g., in theorem statements). [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(3) Proofs of all non-trivial claims are provided in sufficient detail to permit verification by readers with a reasonable degree of expertise. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(4) Complex formalism, such as definitions or proofs, is motivated and explained clearly. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(5) The use of mathematical notation and formalism serves the purpose of enhancing clarity and precision; gratuitous use of mathematical formalism is avoided. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(6) Appropriate citations are given for all non-trivial theoretical tools and techniques. [yes/partially/no] &mdash; <b>[yes]</b></li>
 </ol>
 
 <h3>Articles reporting on computational experiments:</h3>
-<p class="no-indent">Does this paper include computational experiments? <b>[yes]</b></p>
-<ol>
-    <li>All source code required for conducting experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for source code readability and documentation as well as for long-term accessibility. <b>[yes]</b></li>
-    <li>The source code comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
-    <li>The source code comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
-    <li>Raw, unaggregated data from all experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility. <b>[yes]</b></li>
-    <li>The unaggregated data comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
-    <li>The unaggregated data comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
-    <li>If an algorithm depends on randomness, then the method used for generating random numbers and for setting seeds is described in a way sufficient to allow replication of results. <b>[yes]</b></li>
-    <li>The execution environment for experiments, the computing infrastructure (hardware and software) used for running them, is described, including GPU/CPU makes and models; amount of memory (cache and RAM); make and version of operating system; names and versions of relevant software libraries and frameworks. <b>[yes]</b></li>
-    <li>The evaluation metrics used in experiments are clearly explained and their choice is explicitly motivated. <b>[yes]</b></li>
-    <li>The number of algorithm runs used to compute each result is reported. <b>[yes]</b></li>
-    <li>Reported results have not been &ldquo;cherry-picked&rdquo; by silently ignoring unsuccessful or unsatisfactory experiments. <b>[yes]</b></li>
-    <li>Analysis of results goes beyond single-dimensional summaries of performance (e.g., average, median) to include measures of variation, confidence, or other distributional information. <b>[yes]</b></li>
-    <li>All (hyper-) parameter settings for the algorithms/methods used in experiments have been reported, along with the rationale or method for determining them. <b>[yes]</b></li>
-    <li>The number and range of (hyper-) parameter settings explored prior to conducting final experiments have been indicated, along with the effort spent on (hyper-) parameter optimisation. <b>[yes]</b></li>
-    <li>Appropriately chosen statistical hypothesis tests are used to establish statistical significance in the presence of noise effects. <b>[yes]</b></li>
+<p class="no-indent">Does this paper include computational experiments? [yes/no] &mdash; <b>[yes]</b></p>
+<p class="no-indent">If yes, please complete the list below.</p>
+<ol style="list-style-type: none; padding-left: 0;">
+    <li>(1) All source code required for conducting experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for source code readability and documentation as well as for long-term accessibility. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(2) The source code comes with a license that allows free usage for reproducibility purposes. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(3) The source code comes with a license that allows free usage for research purposes in general. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(4) Raw, unaggregated data from all experiments is included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(5) The unaggregated data comes with a license that allows free usage for reproducibility purposes. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(6) The unaggregated data comes with a license that allows free usage for research purposes in general. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(7) If an algorithm depends on randomness, then the method used for generating random numbers and for setting seeds is described in a way sufficient to allow replication of results. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(8) The execution environment for experiments, the computing infrastructure (hardware and software) used for running them, is described, including GPU/CPU makes and models; amount of memory (cache and RAM); make and version of operating system; names and versions of relevant software libraries and frameworks. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(9) The evaluation metrics used in experiments are clearly explained and their choice is explicitly motivated. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(10) The number of algorithm runs used to compute each result is reported. [yes/no] &mdash; <b>[yes]</b></li>
+    <li>(11) Reported results have not been &ldquo;cherry-picked&rdquo; by silently ignoring unsuccessful or unsatisfactory experiments. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(12) Analysis of results goes beyond single-dimensional summaries of performance (e.g., average, median) to include measures of variation, confidence, or other distributional information. [yes/no] &mdash; <b>[yes]</b></li>
+    <li>(13) All (hyper-) parameter settings for the algorithms/methods used in experiments have been reported, along with the rationale or method for determining them. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(14) The number and range of (hyper-) parameter settings explored prior to conducting final experiments have been indicated, along with the effort spent on (hyper-) parameter optimisation. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(15) Appropriately chosen statistical hypothesis tests are used to establish statistical significance in the presence of noise effects. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
 </ol>
 
 <h3>Articles using data sets:</h3>
-<p class="no-indent">Does this work rely on one or more data sets (possibly obtained from a benchmark generator or similar software artifact)? <b>[yes]</b></p>
-<ol>
-    <li>All newly introduced data sets are included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility with a license that allows free usage for research purposes. <b>[yes]</b></li>
-    <li>The newly introduced data set comes with a license that allows free usage for reproducibility purposes. <b>[yes]</b></li>
-    <li>The newly introduced data set comes with a license that allows free usage for research purposes in general. <b>[yes]</b></li>
-    <li>All data sets drawn from the literature or other public sources are accompanied by appropriate citations. <b>[yes]</b></li>
-    <li>All data sets drawn from the existing literature are publicly available. <b>[yes]</b></li>
-    <li>All new data sets and data sets that are not publicly available are described in detail, including relevant statistics, the data collection process and annotation process if relevant. <b>[yes]</b></li>
-    <li>All methods used for preprocessing, augmenting, batching or splitting data sets are described in detail. <b>[yes]</b></li>
+<p class="no-indent">Does this work rely on one or more data sets (possibly obtained from a benchmark generator or similar software artifact)? [yes/no] &mdash; <b>[yes]</b></p>
+<p class="no-indent">If yes, please complete the list below.</p>
+<ol style="list-style-type: none; padding-left: 0;">
+    <li>(1) All newly introduced data sets are included in an online appendix or will be made publicly available upon publication of the paper. The online appendix follows best practices for long-term accessibility with a license that allows free usage for research purposes. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(2) The newly introduced data set comes with a license that allows free usage for reproducibility purposes. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(3) The newly introduced data set comes with a license that allows free usage for research purposes in general. [yes/partially/no] &mdash; <b>[yes]</b></li>
+    <li>(4) All data sets drawn from the literature or other public sources are accompanied by appropriate citations. [yes/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(5) All data sets drawn from the existing literature are publicly available. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(6) All new data sets and data sets that are not publicly available are described in detail, including relevant statistics, the data collection process and annotation process if relevant. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
+    <li>(7) All methods used for preprocessing, augmenting, batching or splitting data sets are described in detail. [yes/partially/no/NA] &mdash; <b>[yes]</b></li>
 </ol>
 
 <h3>Explanations on any of the answers above (optional):</h3>
