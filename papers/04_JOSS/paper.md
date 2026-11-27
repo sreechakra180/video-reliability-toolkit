@@ -9,10 +9,10 @@ tags:
   - uncertainty calibration
   - selective inference
 authors:
-  - name: O. Sree Chakra Reddy
+  - name: Sree Chakra Reddy
     orcid: 0009-0002-4819-291X
     affiliation: "1, 2"
-  - name: Dr. D. Venkatesulu
+  - name: Dr. S. Venkatesulu
     orcid: 0000-0002-1823-9021
     corresponding: true
     affiliation: 1

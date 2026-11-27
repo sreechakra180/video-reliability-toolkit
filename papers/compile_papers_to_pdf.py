@@ -198,12 +198,12 @@ def build_tmlr_document(anonymized: bool = False):
 </div>
 """ if anonymized else """
 <div class="author-block">
-    <span class="author-name">O. Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
-    <span class="author-name">Dr. D. Venkatesulu</span><sup>1</sup><br>
+    <span class="author-name">Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
+    <span class="author-name">Dr. S. Venkatesulu</span><sup>1</sup><br>
     <div class="author-affiliation">
         <sup>1</sup>Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India<br>
         <sup>2</sup>Indian Institute of Technology Madras (IITM Dual Degree Program), Chennai, India<br>
-        Email: <code>sreechakra@rguktrkv.ac.in</code>, <code>venkatesulu.ece@rguktrkv.ac.in</code>
+        Email: <code>sreechakra@rguktrkv.ac.in</code>, <code>v.sugali7@rguktrkv.ac.in</code>
     </div>
 </div>
 """
@@ -340,7 +340,7 @@ Journal of Artificial Intelligence Research (JAIR) — Special Track on Multimod
 
 <div class="author-block">
     <span class="author-name">Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
-    <span class="author-name">D. Venkatesulu</span><sup>1</sup><br>
+    <span class="author-name">S. Venkatesulu</span><sup>1</sup><br>
     <div class="author-affiliation">
         <sup>1</sup>Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India<br>
         <sup>2</sup>Indian Institute of Technology Madras (IITM Dual Degree Program), Chennai, India<br>
@@ -491,12 +491,12 @@ IETE Journal of Research (Taylor & Francis) — Submission Manuscript
 <h1 class="paper-title">Signal-Integrity Analysis and Task-Aware Evidence Verification for Resilient Video Intelligence Systems</h1>
 
 <div class="author-block">
-    <span class="author-name">O. Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
-    <span class="author-name">Dr. D. Venkatesulu</span><sup>1</sup><br>
+    <span class="author-name">Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
+    <span class="author-name">Dr. S. Venkatesulu</span><sup>1</sup><br>
     <div class="author-affiliation">
         <sup>1</sup>Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India<br>
         <sup>2</sup>Indian Institute of Technology Madras (IITM Dual Degree Program), Chennai, India<br>
-        Email: <code>sreechakra@rguktrkv.ac.in</code>, <code>venkatesulu.ece@rguktrkv.ac.in</code>
+        Email: <code>sreechakra@rguktrkv.ac.in</code>, <code>v.sugali7@rguktrkv.ac.in</code>
     </div>
 </div>
 
@@ -573,8 +573,8 @@ Journal of Open Source Software (JOSS) — Software Paper
 <h1 class="paper-title">VideoReliability: A Python Toolkit for Physical Signal Intelligence and Reliability Prediction in Video Large Language Models</h1>
 
 <div class="author-block">
-    <span class="author-name">O. Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
-    <span class="author-name">Dr. D. Venkatesulu</span><sup>1</sup><br>
+    <span class="author-name">Sree Chakra Reddy</span><sup>1, 2</sup> &nbsp;&nbsp;&nbsp;&nbsp;
+    <span class="author-name">Dr. S. Venkatesulu</span><sup>1</sup><br>
     <div class="author-affiliation">
         <sup>1</sup>Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India<br>
         <sup>2</sup>Indian Institute of Technology Madras (IITM Dual Degree Program), Chennai, India
@@ -636,7 +636,7 @@ Journal of Artificial Intelligence Research (JAIR) &mdash; Mandatory Reproducibi
 <h3 style="font-size: 11pt; color: #333; margin-top: 2pt;">C Reproducibility Checklist for JAIR</h3>
 <div class="author-block" style="margin-bottom: 10pt;">
     <b>Manuscript:</b> A Decision-Theoretic Framework for Predicting and Mitigating Multimodal Video Large Language Model Failures<br>
-    <b>Authors:</b> Sree Chakra Reddy, D. Venkatesulu
+    <b>Authors:</b> Sree Chakra Reddy, S. Venkatesulu
 </div>
 
 <p class="no-indent">Select the answers that apply to your research &mdash; one per item.</p>

@@ -1,8 +1,8 @@
 # Academic Publications Suite
 
-**Principal Author**: O. Sree Chakra Reddy  
+**Principal Author**: Sree Chakra Reddy  
 *Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV) & Indian Institute of Technology Madras (IITM Dual Degree Program)*  
-**Supervisor / Mentor**: Dr. D. Venkatesulu  
+**Supervisor / Mentor**: Dr. S. Venkatesulu  
 *Assistant Professor, Department of Electronics and Communication Engineering (ECE), Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India*  
 
 ---

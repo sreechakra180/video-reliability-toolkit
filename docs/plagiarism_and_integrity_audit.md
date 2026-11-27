@@ -1,7 +1,7 @@
 # Academic Integrity, Originality, and Plagiarism Verification Report
 
-**Author**: **O. Sree Chakra Reddy** (IIIT RKV & IIT Madras Dual Degree)  
-**Research Advisor**: **Dr. D. Venkatesulu** (Assistant Professor, Department of ECE, IIIT RKV)  
+**Author**: **Sree Chakra Reddy** (IIIT RKV & IIT Madras Dual Degree)  
+**Research Advisor**: **Dr. S. Venkatesulu** (Assistant Professor, Department of ECE, IIIT RKV)  
 **Date**: November 20, 2026  
 **Target Venues**: TMLR, JAIR, IETE Journal of Research, JOSS  
 

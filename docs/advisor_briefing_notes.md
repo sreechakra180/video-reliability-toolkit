@@ -1,8 +1,8 @@
 # Comprehensive Project Briefing & Guide Presentation Notes
 
-**Candidate**: **O. Sree Chakra Reddy**  
+**Candidate**: **Sree Chakra Reddy**  
 *Dual Degree (B.Tech + M.Tech) in ECE, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV) & Indian Institute of Technology Madras (IIT Madras)*  
-**Faculty Guide & Advisor**: **Dr. D. Venkatesulu**  
+**Faculty Guide & Advisor**: **Dr. S. Venkatesulu**  
 *Assistant Professor, Department of Electronics and Communication Engineering, Rajiv Gandhi University of Knowledge Technologies, RK Valley (IIIT RKV), Andhra Pradesh, India*  
 **Project Title**: *Task-Conditioned Reliability Prediction and Adaptive Physical Recovery for Multimodal Video Large Language Models*  
 
@@ -10,7 +10,7 @@
 
 ## 1. Executive Summary for Your Guide Meeting
 
-When explaining this project to Dr. D. Venkatesulu, you can deliver this exact 2-minute elevator pitch:
+When explaining this project to Dr. S. Venkatesulu, you can deliver this exact 2-minute elevator pitch:
 
 > *"Respected Sir, modern Video Large Language Models (VideoLLMs) like Gemini 1.5, Video-ChatGPT, and Video-LLaVA perform impressively on clean benchmark videos, but in real-world engineering environments, video feeds suffer from signal degradations—such as dropped frames, timestamp jitter, motion blur, and H.264 compression artifacts. Under these conditions, VideoLLMs fail silently: they produce convincing hallucinations while reporting high softmax confidence (ECE = 0.1074).*  
 >  
