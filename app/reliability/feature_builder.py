@@ -1,3 +1,5 @@
+
+
 """
 Feature vector builder for task-conditioned reliability prediction.
 Constructs X = [video_signal_features, task_features, model_features, affordance_mismatch_features].

@@ -40,3 +40,7 @@ video_reliability.db
 *.avi
 *.mov
 
+node_modules/
+.venv/
+*.db
+*.tmp
