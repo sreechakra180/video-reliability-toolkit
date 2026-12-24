@@ -3,7 +3,7 @@
 <!-- demo:start -->
 [![Watch the demo of Video Quality Gate for AI](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/thumb.jpg)](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/)** (3:18, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/)** (3:14, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/video-reliability-toolkit/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Prototype - live tested with a simulated model
 
